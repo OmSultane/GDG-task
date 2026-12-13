@@ -148,15 +148,15 @@ export const TeamSection: React.FC = () => {
             <header className="world-header">
               <div className="world-banner-badge">
                 <PixelMushroom size={18} />
-                <span>SELECT A DOMAIN LEVEL TO EXPLORE</span>
+                <span>SELECT A GDG DOMAIN LEVEL TO EXPLORE</span>
               </div>
               <h2 id="team-world-heading" className="world-title">
-                MEET THE DOMAIN HEADS
+                MEET THE GDG TEAM
               </h2>
               <p className="world-subtitle">
-                Welcome to the Coding Club Kingdom! Click any Domain Head card
-                below to enter their Mario game level and meet all the organizers
-                powering that squad.
+                Welcome to the Google Developer Groups (GDG) Kingdom! Click any
+                domain card below to enter its Mario game level and meet the
+                GDG Members powering our GDG Journey.
               </p>
             </header>
 

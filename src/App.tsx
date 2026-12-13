@@ -7,12 +7,12 @@ export const App: React.FC = () => {
       <header className="tenure-hero">
         <div className="tenure-hero-inner">
           <div className="tenure-club-pill">
-            <span>★ CODING CLUB • TENURE 2026-27 ★</span>
+            <span>★ GOOGLE DEVELOPER GROUPS (GDG) • TENURE 2026-27 ★</span>
           </div>
-          <h1>TENURE LEADERSHIP &amp; SQUADS</h1>
+          <h1>GDG TEAM &amp; TENURE LEADERSHIP</h1>
           <p>
-            Meet the builders, designers, organizers, and community leaders
-            driving our coding club this tenure.
+            Meet the GDG Members, Organizers, and Domain Heads driving our
+            Google Developer Groups (GDG) journey this tenure.
           </p>
         </div>
       </header>
@@ -22,7 +22,7 @@ export const App: React.FC = () => {
       </main>
 
       <footer className="tenure-footer">
-        <p>CODING CLUB • SUPER MARIO WORLD TENURE DIRECTORY</p>
+        <p>GOOGLE DEVELOPER GROUPS (GDG) • SUPER MARIO WORLD TENURE DIRECTORY</p>
       </footer>
     </div>
   );

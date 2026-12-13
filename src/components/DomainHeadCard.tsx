@@ -24,7 +24,11 @@ export const DomainHeadCard: React.FC<DomainHeadCardProps> = ({
         className="domain-head-card"
         style={{ '--card-accent': domain.accentColor } as React.CSSProperties}
         onClick={() => onSelect(domain)}
-        aria-label={`Enter ${domain.domainName} level led by ${domain.head.name}, ${domain.head.designation}`}
+        aria-label={
+          domain.hideHeadShowcase
+            ? `Enter ${domain.domainName} level with ${totalOrganizers} GDG Organizers`
+            : `Enter ${domain.domainName} level led by ${domain.head.name}, ${domain.head.designation}`
+        }
       >
         <div className="domain-card-top">
           <span className="domain-world-tag">{domain.worldCode}</span>

@@ -44,10 +44,14 @@ export const DomainLevelView: React.FC<DomainLevelViewProps> = ({
         </div>
       </div>
 
-      {/* Prominent Domain Head Showcase */}
+      {/* Prominent Domain Head Showcase (or GDG Organizers Intro Banner) */}
       <section
         className="level-head-showcase"
-        aria-label={`${domain.domainName} Head`}
+        aria-label={
+          domain.hideHeadShowcase
+            ? `${domain.domainName} Overview`
+            : `${domain.domainName} Head`
+        }
       >
         <div className="level-head-ribbon">
           <span className="level-head-ribbon-title">
@@ -56,40 +60,59 @@ export const DomainLevelView: React.FC<DomainLevelViewProps> = ({
               {domain.worldCode}: {domain.levelTitle}
             </span>
           </span>
-          <span className="level-head-ribbon-tag">DOMAIN CAPTAIN</span>
+          <span className="level-head-ribbon-tag">
+            {domain.hideHeadShowcase ? 'GDG ORGANIZERS' : 'DOMAIN CAPTAIN'}
+          </span>
         </div>
 
-        <div className="level-head-content">
-          <div className="pixel-portrait-frame pixel-portrait-frame--lg">
-            <img
-              src={domain.head.photo}
-              alt={`${domain.head.name} - ${domain.head.designation}`}
-              className="pixel-portrait-img"
-            />
-          </div>
-
+        {domain.hideHeadShowcase ? (
           <div className="level-head-details">
-            <h3 className="level-head-name">{domain.head.name}</h3>
-            <span className="level-head-designation">
-              {domain.head.designation}
-            </span>
+            <h3 className="level-head-name">GDG Organizers</h3>
             {domain.head.description && (
               <p className="level-head-bio">{domain.head.description}</p>
             )}
-
             <div className="level-head-stats">
               <span className="level-stat-chip">
-                DOMAIN: {domain.domainName.toUpperCase()}
+                COMMUNITY: GOOGLE DEVELOPER GROUPS (GDG)
               </span>
               <span className="level-stat-chip">
-                SQUADS: {domain.organizerGroups.length}
-              </span>
-              <span className="level-stat-chip">
-                ORGANIZERS: {totalOrganizers}
+                TOTAL ORGANIZERS: {totalOrganizers}
               </span>
             </div>
           </div>
-        </div>
+        ) : (
+          <div className="level-head-content">
+            <div className="pixel-portrait-frame pixel-portrait-frame--lg">
+              <img
+                src={domain.head.photo}
+                alt={`${domain.head.name} - ${domain.head.designation}`}
+                className="pixel-portrait-img"
+              />
+            </div>
+
+            <div className="level-head-details">
+              <h3 className="level-head-name">{domain.head.name}</h3>
+              <span className="level-head-designation">
+                {domain.head.designation}
+              </span>
+              {domain.head.description && (
+                <p className="level-head-bio">{domain.head.description}</p>
+              )}
+
+              <div className="level-head-stats">
+                <span className="level-stat-chip">
+                  DOMAIN: {domain.domainName.toUpperCase()}
+                </span>
+                <span className="level-stat-chip">
+                  SQUADS: {domain.organizerGroups.length}
+                </span>
+                <span className="level-stat-chip">
+                  ORGANIZERS: {totalOrganizers}
+                </span>
+              </div>
+            </div>
+          </div>
+        )}
       </section>
 
       {/* Organizers Grouped by Stage */}
@@ -124,7 +147,7 @@ export const DomainLevelView: React.FC<DomainLevelViewProps> = ({
         <div className="level-clear-note">
           <PixelFlag size={24} />
           <span>
-            Level Explored! Return to the World Map to inspect other club domains.
+            Level Explored! Return to the World Map to inspect other Google Developer Groups (GDG) domains.
           </span>
         </div>
 
