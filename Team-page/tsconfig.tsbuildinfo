@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/domainheadcard.tsx","./src/components/domainlevelview.tsx","./src/components/gamehud.tsx","./src/components/organizercard.tsx","./src/components/pixelart.tsx","./src/components/teamsection.tsx","./src/data/teamdata.ts","./src/utils/avatargenerator.ts","./src/utils/marioaudio.ts"],"version":"5.9.3"}
